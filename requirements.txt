@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn>=0.13
+wfdb
+PyWavelets
+neurokit2
+joblib
+jupyter
