@@ -92,6 +92,10 @@ The following values are transcribed from the saved output in the supplied noteb
 
 Validation-selected class thresholds in the saved run were CD 0.35, HYP 0.40, MI 0.35, NORM 0.20, and STTC 0.40.
 
+## Research Publication
+
+A related research manuscript based on this project has been **accepted for publication** and is currently awaiting online publication. Publication details will be updated once available.
+
 ## Installation
 
 Use Python 3.10 or newer in a virtual environment (recommended).
@@ -184,4 +188,5 @@ Review the dataset's CC BY 4.0 terms on the [official PhysioNet page](https://ph
 
 ## Author
 
-Add your name, GitHub profile, and contact details here before publishing if you want the repository to identify you as the project author.
+Arijeet Purkayastha, Adarsh Pradhan, Ayush Das
+Github: https://github.com/Arijeet0615
